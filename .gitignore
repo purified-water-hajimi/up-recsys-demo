@@ -1,0 +1,7 @@
+﻿bin/
+*.obj
+*.exe
+*.pdb
+data/*.db-wal
+data/*.db-shm
+data/test_*
